@@ -14,7 +14,7 @@ spec:
         app: guestbook-simple
     spec:
       containers:
-      - image: ghcr.io/Rochdy/guestbook:latest
+      - image: ghcr.io/Rochdy/kargo-demo:latest
         name: guestbook-simple
         ports:
         - name: http

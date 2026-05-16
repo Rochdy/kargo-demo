@@ -6,5 +6,5 @@ metadata:
 spec:
   subscriptions:
   - image:
-      repoURL: ghcr.io/Rochdy/guestbook
+      repoURL: ghcr.io/Rochdy/kargo-demo
       imageSelectionStrategy: SemVer
